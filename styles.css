@@ -1,0 +1,144 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    margin: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero {
+    background-image: url("images/torshov.jpg");
+    background-size: cover;
+    width: 82.6%;
+    height: 400px;
+}
+
+.hero-text {
+    color: #FFFFFF;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 0px;
+}
+
+#hero-text-visit {
+    background: #1D3557;
+    /* width: 320px;
+    height: 55px; */
+    padding: 8px 10px;
+    border-radius: 15px;
+    font-size: 48px;
+}
+
+#hero-text-enjoy {
+    background: #457B9D;
+    font-size: 24px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.activities {
+    background: #F1FAEE;
+    padding: 20px;
+    width: 80%;
+    height: 400px;
+    display: block;
+    align-items: center;
+}
+
+.activitiy-images {
+    border: 2px solid #1D3557;
+    border-radius: 50px;
+    display: flex;
+    padding: 20px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#activity-img {
+    width: 100px;
+    border-radius: 50px;
+}
+
+.activities-main-title {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1D3557;
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+#activity-title {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1D3557;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+#activity-desc {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1D3557;
+    font-size: 24px;
+    font-weight: 300;
+}
+
+.guide {
+    background: #A8DADC;
+    padding: 20px;
+    margin-top: 30px;
+    width: 400px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 5px solid #1D3557;
+    border-radius: 15px;
+}
+
+#guide-img {
+    width: 180px;
+    height: 250px;
+    border-radius: 10px;
+}
+
+#guide-title {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1D3557;
+    font-size: 28px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+#guide-desc {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1D3557;
+    font-size: 20px;
+    font-weight: 300;
+    margin-top: 20px;
+}
+
+#guide-name {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1D3557;
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 20px;
+}
